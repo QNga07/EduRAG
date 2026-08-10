@@ -1,0 +1,5 @@
+langchain
+langchain-huggingface 
+chromadb
+python-dotenv
+beautifulsoup4

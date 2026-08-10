@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Bỏ qua file chứa API Key
+.env
+
+# Bỏ qua các file tự sinh của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua database
+chroma_db/
