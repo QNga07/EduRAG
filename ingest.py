@@ -1,3 +1,5 @@
+# Copyright (c) 2026 QNga07
+# Licensed under the MIT License. See LICENSE file in the project root.
 # ingest.py
 """
 Nạp các file PDF từ thư mục data/ vào ChromaDB.

@@ -1,4 +1,5 @@
-
+# Copyright (c) 2026 QNga07
+# Licensed under the MIT License. See LICENSE file in the project root.
 from typing import List, Dict, Any, Set, Optional
 
 

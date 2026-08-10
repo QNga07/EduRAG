@@ -1,3 +1,5 @@
+# Copyright (c) 2026 QNga07
+# Licensed under the MIT License. See LICENSE file in the project root.
 from dotenv import load_dotenv
 load_dotenv()  # Phải gọi dòng này trước khi import rag_tool
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 QNga07
+# Licensed under the MIT License. See LICENSE file in the project root.
 import os
 from dotenv import load_dotenv
 from langchain_chroma import Chroma

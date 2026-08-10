@@ -1,3 +1,5 @@
+# Copyright (c) 2026 QNga07
+# Licensed under the MIT License. See LICENSE file in the project root.
 """
 Test cho AcademicScheduler - chạy: python test_scheduler.py
 (không cần cài pytest, dùng unittest có sẵn trong Python)

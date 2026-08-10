@@ -1,3 +1,5 @@
+# Copyright (c) 2026 QNga07
+# Licensed under the MIT License. See LICENSE file in the project root.
 # rag_tool.py
 """
 EduRAG project – RAG tool for searching regulatory documents.
